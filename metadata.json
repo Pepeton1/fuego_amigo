@@ -1,0 +1,6 @@
+{
+  "name": "Fuego Amigo - Party Game Social",
+  "description": "Party game social presencial en tiempo real para Smart TV y smartphones con dilemas morales, incomodidad divertida y puntuación psicológica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

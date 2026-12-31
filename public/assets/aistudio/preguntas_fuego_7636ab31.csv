@@ -1,0 +1,641 @@
+id,nivel,tipo,texto_pregunta
+1,verde,eleccion,¿Quién de aquí se perdería en un centro comercial siguiendo un letrero de salida?
+2,verde,eleccion,¿Quién es más probable que intente pagar con una tarjeta vencida o sin fondos por error?
+3,verde,eleccion,¿Quién se tropezaría con una banqueta totalmente plana y le echaría la culpa a sus zapatos?
+4,verde,eleccion,¿Quién se quedaría dormido primero durante una película de cine en la primera fila?
+5,verde,eleccion,"¿Quién es más probable que responda un mensaje tres días después diciendo 'ay, se me olvidó enviar el mensaje'?"
+6,verde,eleccion,¿Quién de los presentes se asustaría más fácil con una película de terror de bajo presupuesto?
+7,verde,eleccion,¿Quién llevaría una maleta de 25 kilos para un viaje de fin de semana de dos días?
+8,verde,eleccion,¿Quién de aquí sería el primero en pedir comida a domicilio aunque la cocina esté llena de mandado?
+9,verde,eleccion,¿Quién lloraría primero en la boda de un conocido al que apenas le habla?
+10,verde,eleccion,¿Quién es el más propenso a confundir a un desconocido en la calle con un amigo y saludar con entusiasmo?
+11,verde,eleccion,¿Quién compraría una herramienta o utensilio de cocina raro que solo usará una vez en su vida?
+12,verde,eleccion,¿Quién es más probable que se equivoque de fecha u hora al agendar una cita importante?
+13,verde,eleccion,¿Quién se comería el último pedazo de pizza/pastel de la caja sin preguntarle a nadie?
+14,verde,eleccion,¿Quién duraría más tiempo sin darse cuenta de que trae la playera o camisa al revés?
+15,verde,eleccion,¿Quién es el más alérgico a hacer filas y se desesperaría a los tres minutos?
+16,verde,eleccion,¿Quién de aquí rompería por accidente un adorno caro en una tienda y trataría de disimular?
+17,verde,ranking,Ordénalos del que tiene peor gusto musical al que armaría la mejor playlist para un viaje en carretera.
+18,verde,ranking,Ordénalos del más impuntual que siempre llega 'a 5 minutos' al que llega media hora antes.
+19,verde,ranking,Ordénalos del que tiene el sueño más pesado que ni un sismo despierta al que tiene insomnio crónico.
+20,verde,ranking,Ordénalos del más despistado que pierde las llaves diario al más organizado y estructurado.
+21,verde,ranking,Ordénalos del más picky/mañoso para comer al que se come lo que le pongan enfrente.
+22,verde,ranking,Ordénalos del más adicto a revisar las redes sociales al que olvida su celular en la otra pieza.
+23,verde,ranking,Ordénalos del que peor maneja bajo presión al que mantiene la calma en medio del caos.
+24,verde,ranking,Ordénalos del más torpe físicamente al que tiene reflejos de ninja.
+25,verde,ranking,Ordénalos del que tiene el escritorio/cuarto más desordenado al más maniaco del orden.
+26,verde,ranking,Ordénalos del más propenso a enfermarse de la panza en la calle al que tiene estómago de acero.
+27,verde,ranking,Ordénalos del que se gasta la quincena el primer día al que ahorra hasta los centavos de cambio.
+28,verde,ranking,Ordénalos del que tarda horas arreglándose para salir al que se viste en 3 minutos exactos.
+29,verde,ranking,Ordénalos del que peor cuenta los chistes arruinando el final al mejor cuentacuentos del grupo.
+30,verde,ranking,Ordénalos del que da los peores regalos de cumpleaños al que siempre atina al detalle perfecto.
+31,verde,ranking,Ordénalos del más friolento que usa suéter en primavera al que siempre tiene calor.
+32,verde,ranking,Ordénalos del que más horas pasa pegado a una pantalla al que prefiere andar al aire libre.
+33,amarillo,eleccion,¿Quién es el más probable de arruinar una sorpresa o un regalo porque no sabe guardar un secreto?
+34,amarillo,eleccion,¿Quién de aquí se metería en una discusión acalorada en internet con un desconocido a las 2 AM?
+35,amarillo,eleccion,¿Quién es el más propenso a inventar una excusa médica ridícula para cancelar un plan a última hora?
+36,amarillo,eleccion,¿Quién de los presentes se cree experto en un tema del que en realidad no sabe absolutamente nada?
+37,amarillo,eleccion,¿Quién sería el primero en enojarse y hacer berrinche si pierde en un juego de mesa familiar?
+38,amarillo,eleccion,¿Quién de aquí presume más en sus redes sociales una vida que en realidad no tiene?
+39,amarillo,eleccion,¿Quién es más probable que pida prestado algo y tardé meses (o años) en devolverlo?
+40,amarillo,eleccion,¿Quién se queja más por la cuenta o revisa los centavos cuando se divide el boleto del restaurante?
+41,amarillo,eleccion,¿Quién es el más exagerado e hipocondríaco cuando le da un simple resfriado?
+42,amarillo,eleccion,¿Quién es el más propenso a quedarse dormido en una fiesta o reunión social activa?
+43,amarillo,eleccion,¿Quién es más propenso a hacer una escena de celos ridícula por algo completamente inocente?
+44,amarillo,eleccion,¿Quién de los presentes sería el peor copiloto porque se duerme o va viendo el teléfono todo el viaje?
+45,amarillo,eleccion,¿Quién trataría de regatear el precio de algo en una tienda departamental formal?
+46,amarillo,eleccion,¿Quién es el más probable a prometer que 'ya va saliendo de su casa' cuando apenas se va entrando a bañar?
+47,amarillo,eleccion,¿Quién es el más propenso a publicar una indirecta venenosa en sus historias de Instagram/Facebook?
+48,amarillo,eleccion,¿Quién se comería la comida etiquetada de otra persona en el refrigerador del trabajo o casa?
+49,amarillo,ranking,Ordénalos del más codo al más gastalón cuando salen a cenar en grupo.
+50,amarillo,ranking,Ordénalos del más rencoroso que se acuerda de lo que le hiciste en 2015 al que olvida todo en 5 minutos.
+51,amarillo,ranking,Ordénalos del más dramático/exagerado ante un problema pequeño al más frío y desapegado.
+52,amarillo,ranking,Ordénalos del que tiene peor mala copa (o se pone insoportable) al que bebe y solo da amor y risas.
+53,amarillo,ranking,Ordénalos del más chismoso e informado de la vida ajena al que nunca se entera de nada.
+54,amarillo,ranking,Ordénalos del más soberbio/orgulloso al que no le cuesta nada pedir perdón y reconocer sus errores.
+55,amarillo,ranking,Ordénalos del más flojo/flojo para el trabajo físico al más hiperactivo y chambeador.
+56,amarillo,ranking,Ordénalos del que más finge sonrisas cuando alguien le cae mal al que se le nota el asco en la cara inmediatamente.
+57,amarillo,ranking,Ordénalos del más presumido con sus logros al más humilde y bajo perfil.
+58,amarillo,ranking,Ordénalos del más cobarde frente a un murciélago/cucaracha al que la agarra con la mano sin parpadear.
+59,amarillo,ranking,Ordénalos del que más se queja de su suerte al que siempre le encuentra el lado positivo a las desgracias.
+60,amarillo,ranking,Ordénalos del que tiene el sentido del humor más pesado/negro al que se ofende por cualquier chiste.
+61,amarillo,ranking,Ordénalos del más dependiente de su pareja/familia al más independiente y solitario.
+62,amarillo,ranking,Ordénalos del más malhablado/grosero al que cuida su lenguaje impecablemente.
+63,amarillo,ranking,Ordénalos del que peor sabe dar consejos de vida al que parece terapeuta profesional.
+64,amarillo,ranking,Ordénalos del que se viste con menos estilo/combinación al que parece modelo de revista.
+65,naranja,eleccion,"Si tuvieras que esconder un cadáver y confiar tu vida a uno de ellos, ¿a quién elegirías?"
+66,naranja,eleccion,¿Quién es más probable que mantenga una conversación coqueta con su ex 'solo por amabilidad'?
+67,naranja,eleccion,¿Quién de los presentes sería el primero en vender a un amigo por un millón de pesos?
+68,naranja,eleccion,¿A quién de los acusados le confiarías el manejo de tus contraseñas y secretos más oscuros sin dudarlo?
+69,naranja,eleccion,¿Quién de aquí es el más propenso a revisar el celular de su pareja a escondidas mientras duerme?
+70,naranja,eleccion,¿Quién de los presentes oculta el secreto o anécdota más escandalosa que destruyó un grupo o amistad?
+71,naranja,eleccion,¿Quién es más probable que se enamore obsesivamente de alguien que vio una sola vez en el camión/café?
+72,naranja,eleccion,¿Quién de aquí perdonaría una infidelidad comprobada solo para no quedarse solo o sola?
+73,naranja,eleccion,¿Quién es el más propenso a armar un pleito físico o griterío en público por un arranque de ira?
+74,naranja,eleccion,¿Quién de los presentes es el más doble cara cuando habla a espaldas de sus amigos más cercanos?
+75,naranja,eleccion,¿Quién de los acusados cree seriamente que es el más atractivo del grupo aunque nadie más esté de acuerdo?
+76,naranja,eleccion,"Si tuvieras que pedir dinero prestado para salir de la cárcel a medianoche, ¿a quién llamarías primero?"
+77,naranja,eleccion,¿Quién de los presentes oculta la fantasía o gusto culposo más bizarro que incomodaría al grupo?
+78,naranja,eleccion,¿Quién es el más probable a coquetear abiertamente con el/la mesero/a enfrente de su propia cita o pareja?
+79,naranja,eleccion,¿Quién de los presentes cambiaría radicalmente su personalidad o gustos solo para agradar a su nuevo ligue?
+80,naranja,eleccion,¿Quién de los acusados es el más manipulador cuando quiere salirse con la suya en una discusión?
+81,naranja,ranking,Ordénalos del que peor disimula cuando alguien le cae mal al que es un hipócrita profesional.
+82,naranja,ranking,Ordénalos del más celoso y posesivo en sus relaciones al más desapegado y despreocupado.
+83,naranja,ranking,Ordénalos del que tiene los secretos más turbios en su celular al que tiene su teléfono como libro abierto.
+84,naranja,ranking,Ordénalos del que más fácil caería en una estafa piramidal al más desconfiado y astuto.
+85,naranja,ranking,"Ordénalos del más rencoroso que jamás perdona una traición al que da segundas, terceras y quintas oportunidades."
+86,naranja,ranking,Ordénalos del más vengativo que planea su revancha en silencio al que simplemente se da la vuelta y olvida.
+87,naranja,ranking,Ordénalos del que más se deja influenciar por lo que digan sus papás/suegros al que toma sus decisiones sin importarle nadie.
+88,naranja,ranking,Ordénalos del que tiene peor ojo para elegir pareja al que siempre consigue parejas de excelente nivel.
+89,naranja,ranking,Ordénalos del que más oculta sus ingresos/gastos por desconfianza al que platica su economía abiertamente.
+90,naranja,ranking,Ordénalos del que daría el peor testimonio en un juicio para salvarte al que mentiría bajo juramento por ti.
+91,naranja,ranking,Ordénalos del que más trabajo le cuesta admitir cuando está enamorado al que se clava en la primera cita.
+92,naranja,ranking,Ordénalos del más juzgón y critón con las decisiones de vida ajenas al más comprensivo y empático.
+93,naranja,ranking,Ordénalos del que tiene el ego más frágil que se rompe con una crítica al que tiene una autoestima inquebrantable.
+94,naranja,ranking,Ordénalos del más propenso a crear chismes dentro del grupo al que odia el drama y lo evita a toda costa.
+95,naranja,ranking,Ordénalos del que sería el peor jefe/líder autoritario al que sería el líder más justo y querido.
+96,naranja,ranking,Ordénalos del que más oculta sus verdaderas intenciones al que es transparente como el agua.
+97,rojo,eleccion,"¿A cuál de los presentes elegirías para naufragar en una isla desierta, sabiendo que las probabilidades de volver son nulas?"
+98,rojo,eleccion,¿Quién de los presentes es el más probable que tenga una cuenta o perfil falso en redes para espiar a sus ex o rivales?
+99,rojo,eleccion,"Si tuvieras que pasar un año entero atrapado en una cabaña nevada con solo uno de ellos, ¿a quién descartarías PRIMERO por insoportable?"
+100,rojo,eleccion,¿Quién de aquí mantendría una relación paralela en secreto durante años sin sentir el más mínimo remordimiento?
+101,rojo,eleccion,¿Quién de los acusados aceptaría volver con su ex tóxico a cambio de dinero o un beneficio material fuerte?
+102,rojo,eleccion,¿Quién de los presentes ha coqueteado o sentido atracción real por la pareja de uno de los amigos de esta mesa?
+103,rojo,eleccion,¿Quién es el más propenso a abandonar a sus amigos en medio de una situación peligrosa o de bronca por salvar su propio pellejo?
+104,rojo,eleccion,¿A cuál de los presentes le confiarías la custodia de tus hijos o mascotas si supieras que te vas a ausentar un año?
+105,rojo,eleccion,¿Quién de aquí sería capaz de fingir una enfermedad o tragedia familiar solo para salirse de un compromiso grave?
+106,rojo,eleccion,"¿Quién de los acusados tiene el historial amoroso más tóxico, caótico y lleno de drama destructivo?"
+107,rojo,eleccion,¿Quién de los presentes sería el primero en traicionar una promesa sagrada si la tentación o la recompensa es lo suficientemente alta?
+108,rojo,eleccion,¿Quién de aquí es el más propenso a guardar un rencor destructivo durante años hacia alguien de este mismo grupo?
+109,rojo,eleccion,"Si tuvieras que sacrificar la reputación de uno de los presentes para salvar la tuya propia en un escándalo público, ¿a quién sacrificarías?"
+110,rojo,eleccion,¿Quién de los presentes es el que menos probabilidades tiene de ser leal cuando las cosas se ponen realmente difíciles?
+111,rojo,eleccion,¿Quién de los acusados sería el más propenso a coquetear abiertamente con alguien solo por despecho hacia su expareja?
+112,rojo,eleccion,"¿Quién de los presentes consideras que tiene la mentalidad más fría, calculadora y despiadada cuando busca un objetivo personal?"
+113,rojo,ranking,Ordénalos del más infiel en potencia al más incorruptible e irreprochable.
+114,rojo,ranking,Ordénalos del más falso en sus relaciones sociales al más leal y transparente.
+115,rojo,ranking,Ordénalos del que tiene la mente más pervertida y sucia al más puro e inocente.
+116,rojo,ranking,Ordénalos del más propenso a ser el 'tercero en discordia' rompe-hogares al que respeta sagradamente las relaciones ajenas.
+117,rojo,ranking,Ordénalos del que tiene el ego más inflado e insoportable al más modesto y terrenal.
+118,rojo,ranking,Ordénalos del que sería capaz de la peor traición financiera/económica al más honesto a prueba de todo.
+119,rojo,ranking,Ordénalos del más manipulador emocional con sus parejas al más sincero y respetuoso.
+120,rojo,ranking,Ordénalos del que oculta la peor cara cuando se enoja de verdad al que mantiene la cordura y el respeto siempre.
+121,rojo,ranking,Ordénalos del más convenenciero que solo busca gente por interés al amigo más desinteresado y entregado.
+122,rojo,ranking,Ordénalos del que tiene los estándares morales más relajados/cuestionables al más estricto y moralista.
+123,rojo,ranking,Ordénalos del que destruiría un chisme guardado por imprudente al guardián definitivo de secretos.
+124,rojo,ranking,Ordénalos del más probable a tener una vida secreta oculta al que no tiene nada absolutamente que esconder.
+125,rojo,ranking,Ordénalos del que menos tolera que le lleven la contraria al más abierto a escuchar opiniones opuestas.
+126,rojo,ranking,Ordénalos del que más se aprovecha de la buena fe de los demás al más generoso y altruista.
+127,rojo,ranking,Ordénalos del que saldría huyendo primero en una emergencia real al que arriesgaría su vida por los demás.
+128,rojo,ranking,Ordénalos del más tóxico y chantajista en sus amistades al compañero más sano y constructivo.
+129,verde,eleccion,¿Quién de aquí iría al super por dos cosas y saldría con un carrito lleno y sin lo que ocupaba?
+130,verde,eleccion,¿Quién es más probable que intente arreglar algo de la casa con cinta adhesiva antes de llamar a un técnico?
+131,verde,eleccion,¿Quién de los presentes se quedaría encerrado en el baño por no entender cómo funciona el pasador?
+132,verde,eleccion,¿Quién es más propenso a mandar un audio de 8 minutos para contar algo que se decía en una oración?
+133,verde,eleccion,"¿Quién de aquí compraría una membresía del gimnasio, iría un día y nunca más volvería?"
+134,verde,eleccion,¿Quién de los acusados es el más propenso a llorar de emoción con un comercial de perritos?
+135,verde,eleccion,¿Quién es más probable que se equivoque de coche en un estacionamiento e intente abrirlo con la alarma?
+136,verde,eleccion,¿Quién se comería el postre de alguien más del refrigerador y le echaría la culpa al perro?
+137,verde,eleccion,¿Quién de aquí se tropezaría subiendo un escenario o estrado frente a cientos de personas?
+138,verde,eleccion,¿Quién es más probable que olvide el nombre de la persona que le acaban de presentar hace dos segundos?
+139,verde,eleccion,¿Quién llevaría su propio guisado o botana a una reunión porque es excesivamente quisquilloso con la comida?
+140,verde,eleccion,¿Quién de los presentes tardaría más en darse cuenta de que trae dos calcetines de diferente color?
+141,verde,eleccion,¿Quién es más probable que compre algo en oferta por internet solo 'por si se llega a ofrecer'?
+142,verde,eleccion,¿Quién de aquí se asustaría con su propia sombra caminando de noche por el pasillo de su casa?
+143,verde,eleccion,¿Quién se quedaría dormido con la tele prendida y se despertaría si alguien se la apaga?
+144,verde,eleccion,¿Quién de los acusados es el más propenso a quemar hasta el agua intentando hacer un huevo estrellado?
+145,verde,ranking,Ordénalos del que tiene la letra más fea e ilegible al que parece que escribe con tipografía de computadora.
+146,verde,ranking,Ordénalos del más mañoso para comer verduras al que se come cualquier ensalada sin renegar.
+147,verde,ranking,Ordénalos del más dependiente del café por las mañanas al que funciona con pura energía natural.
+148,verde,ranking,Ordénalos del más propenso a romper cosas por accidente al que tiene manos de cirujano.
+149,verde,ranking,Ordénalos del que tiene la memoria más volátil que olvida todo al que tiene memoria fotográfica.
+150,verde,ranking,Ordénalos del que responde los mensajes en segundos al que los responde a la semana siguiente.
+151,verde,ranking,Ordénalos del más sensible a las películas tristes al que no suelta ni una lágrima ni de broma.
+152,verde,ranking,Ordénalos del más adicto a comprar curiosidades por internet al más austero y medido.
+153,verde,ranking,Ordénalos del que peor sentido de la orientación tiene al que es un GPS humano.
+154,verde,ranking,Ordénalos del más caluroso que duerme con clima helado al que duerme con dos cobijas en verano.
+155,verde,ranking,Ordénalos del que acumula más objetos inútiles en casa al que es un minimalista radical.
+156,verde,ranking,Ordénalos del que tarda más en contestar llamadas telefónicas al que contesta al primer timbre.
+157,verde,ranking,Ordénalos del que hace las maletas peor organizadas al que dobla todo con técnica militar.
+158,verde,ranking,Ordénalos del más madrugador de fin de semana al que despierta después del mediodía.
+159,verde,ranking,Ordénalos del que tiene peor tono de voz cantando al que parece corista profesional.
+160,verde,ranking,Ordénalos del más descuidado con la batería de su celular al que siempre trae cargador y batería portátil.
+161,amarillo,eleccion,¿Quién de aquí es el más propenso a colgarse de una conversación ajena para dar su opinión sin que lo inviten?
+162,amarillo,eleccion,¿Quién de los acusados fingiría que sabe hablar inglés fluido en una entrevista de trabajo?
+163,amarillo,eleccion,¿Quién es más probable que devuelva un platillo en un restaurante solo porque la presentación no le gustó?
+164,amarillo,eleccion,¿Quién de aquí daría un consejo financiero desastroso que termine arruinando a un amigo?
+165,amarillo,eleccion,¿Quién de los presentes se enojaría seriamente si no lo eligen primero en un juego de equipo?
+166,amarillo,eleccion,¿Quién es el más propenso a buscar en Google sus síntomas y convencerse de que le quedan dos días de vida?
+167,amarillo,eleccion,¿Quién de los acusados presumiría un descuento ridículo de $5 pesos como si hubiera hecho el negocio del año?
+168,amarillo,eleccion,¿Quién de aquí usaría la ropa de su pareja o hermano sin pedir permiso y la devolvería sucia?
+169,amarillo,eleccion,¿Quién es más probable que pida favores gigantescos como si no costaran nada de trabajo?
+170,amarillo,eleccion,¿Quién de los presentes se quedaría viendo fijamente a alguien con mal comportamiento en público hasta incomodarlo?
+171,amarillo,eleccion,¿Quién de aquí haría una berrinche infantil si le cambian el itinerario de un viaje a última hora?
+172,amarillo,eleccion,¿Quién es el más propenso a dormirse en una junta o reunión importante de trabajo?
+173,amarillo,eleccion,¿Quién de los acusados compraría la versión más cara de algo solo por ostentar la marca frente a los demás?
+174,amarillo,eleccion,¿Quién de los presentes es el más propenso a dar excusas absurdas para no pagar la tanda a tiempo?
+175,amarillo,eleccion,¿Quién de aquí se metería a una fila larga fingiendo que va a buscar a un familiar adelantado?
+176,amarillo,eleccion,¿Quién de los acusados sería el peor anfitrión por no tener ni agua fresca que ofrecer a sus visitas?
+177,amarillo,ranking,Ordénalos del más intenso al organizar eventos al que le da flojera hasta confirmar asistencia.
+178,amarillo,ranking,Ordénalos del que más busca aprobación en redes sociales al que le importa un bledo la opinión pública.
+179,amarillo,ranking,Ordénalos del más delicado con la limpieza de su casa al que vive feliz en el desorden aceptable.
+180,amarillo,ranking,Ordénalos del que tiene el carácter más mecha corta al que tiene la paciencia de un santo.
+181,amarillo,ranking,Ordénalos del más fijado en los defectos de los demás al que no le toma importancia a nada.
+182,amarillo,ranking,Ordénalos del que peor reacciona cuando lo corrigen al que acepta críticas con madurez.
+183,amarillo,ranking,Ordénalos del más chismoso con las noticias de la colonia/vecinos al más despistado del barrio.
+184,amarillo,ranking,Ordénalos del que más gasta en ropa y estética al que viste con lo primero que encuentra.
+185,amarillo,ranking,Ordénalos del más codo para dar propinas al que deja propina generosa sin fijarse.
+186,amarillo,ranking,Ordénalos del más preocupon e inseguro del futuro al más relajado y despreocupado.
+187,amarillo,ranking,Ordénalos del que más presume a sus conocidos influyentes al más humilde con sus contactos.
+188,amarillo,ranking,Ordénalos del que tiene hábitos de salud más deplorables al más obsesivo con la vida fitness.
+189,amarillo,ranking,Ordénalos del más coqueto/amigable de más al que pone una barrera seria con desconocidos.
+190,amarillo,ranking,Ordénalos del más propenso a hacer dramas por celos profesionales al que celebra el éxito ajeno.
+191,amarillo,ranking,Ordénalos del que menos tolera el ruido al que puede dormir en medio de una fiesta.
+192,amarillo,ranking,Ordénalos del que se asusta más con cualquier imprevisto al que mantiene mente fría ante todo.
+193,naranja,eleccion,¿Quién de los presentes ocultaría un choque ligero al coche de un amigo con tal de no pagarlo?
+194,naranja,eleccion,¿Quién es el más propenso a stalkear el perfil de la ex pareja de su novio/a hasta llegar a 2012?
+195,naranja,eleccion,¿Quién de los acusados inventaría un chisme piadoso para separar a una pareja que siente que 'no combina'?
+196,naranja,eleccion,¿Quién de aquí revisaría los cajones o el clóset de una casa ajena si lo dejan solo 5 minutos?
+197,naranja,eleccion,¿Quién de los presentes aceptaría un trabajo dudoso con tal de ganar el triple de su sueldo actual?
+198,naranja,eleccion,¿Quién de los acusados sería el primero en borrar los chats comprometidos antes de entregar su celular?
+199,naranja,eleccion,¿Quién de aquí ha coqueteado con alguien solo para conseguir un trato preferencial o un descuento?
+200,naranja,eleccion,¿Quién de los presentes es el más propenso a manipular una historia para quedar siempre como la víctima?
+201,naranja,eleccion,¿Quién de los acusados se quedaría con un dinero encontrado en la mesa de un amigo si nadie lo vio?
+202,naranja,eleccion,¿Quién de aquí sería el primero en criticar la crianza o vida familiar de los demás a sus espaldas?
+203,naranja,eleccion,¿Quién de los presentes aceptaría una cita con alguien que le cae mal solo por ir a un restaurante carísimo gratis?
+204,naranja,eleccion,¿Quién de los acusados es el más propenso a tener una cuenta secreta en apps de citas estando en pareja?
+205,naranja,eleccion,¿Quién de aquí dejaría plantar a sus amigos de años si le sale un plan de último momento con alguien que le gusta?
+206,naranja,eleccion,¿Quién de los presentes oculta la mentira financiera más grande a su propia pareja o familia?
+207,naranja,eleccion,¿Quién de los acusados es el más propenso a armar un berrinche para arruinarle el cumpleaños a alguien por celos de atención?
+208,naranja,eleccion,¿Quién de aquí juzga más severamente a los demás por su estatus económico o social?
+209,naranja,ranking,Ordénalos del más propenso a ventilar intimidades de pareja en público al más reservado y discreto.
+210,naranja,ranking,Ordénalos del que tiene las ambiciones más desmedidas al que se conforma fácilmente con poco.
+211,naranja,ranking,Ordénalos del más chantajista emocional al más recto y directo al hablar.
+212,naranja,ranking,Ordénalos del que peor sabe manejar el éxito ajeno (envidioso) al más alegre por los triunfos del grupo.
+213,naranja,ranking,Ordénalos del que más oculta sus fracasos por vergüenza al que habla de sus errores abiertamente.
+214,naranja,ranking,Ordénalos del más rencoroso con sus ex parejas al que mantiene una madura amistad con ellas.
+215,naranja,ranking,Ordénalos del más hipócrita al dar pésames o felicitaciones al más auténtico y sincero.
+216,naranja,ranking,Ordénalos del que más fácil traicionaría una confidencialidad al que se lleva los secretos a la tumba.
+217,naranja,ranking,Ordénalos del que tiene las expectativas más irrealistas con sus parejas al más pragmático.
+218,naranja,ranking,Ordénalos del más propenso a hacer escenas dramáticas en reuniones al que mantiene la compostura siempre.
+219,naranja,ranking,Ordénalos del que más usa la mentira piadosa como recurso diario al que dice la verdad aunque duela.
+220,naranja,ranking,Ordénalos del más influenciable por modas/tendencias al que tiene un criterio totalmente propio.
+221,naranja,ranking,Ordénalos del que más descuida las relaciones de amistad por andar de novio/a al que equilibra todo.
+222,naranja,ranking,Ordénalos del más interesado en aparentar lujo al que le es indiferente el estatus social.
+223,naranja,ranking,Ordénalos del que peor reacciona al rechazo amoroso al que lo supera con total elegancia.
+224,naranja,ranking,Ordénalos del más manipulador al distribuir tareas o culpas al más justo y equitativo.
+225,rojo,eleccion,¿Quién de los presentes sería capaz de estafar a un familiar lejano si supiera que no habrá consecuencias legales?
+226,rojo,eleccion,¿Quién de los acusados mantendría una doble vida con otra familia secreta si tuviera los recursos para financiarla?
+227,rojo,eleccion,¿Quién de aquí sería el primero en divulgar un foto/video comprometedor de un enemigo por venganza pura?
+228,rojo,eleccion,¿Quién de los presentes oculta la adicción o vicio más peligroso que destruiría su reputación si se supiera?
+229,rojo,eleccion,¿Quién de los acusados sería capaz de culpar a un inocente por un delito menor para salvar su propio pellejo?
+230,rojo,eleccion,¿Quién de aquí le ha deseado en secreto un fracaso rotundo o desgracia a alguien presente en esta mesa?
+231,rojo,eleccion,¿Quién de los presentes vendería información confidencial de su empresa/trabajo por una suma fuerte de dinero?
+232,rojo,eleccion,¿Quién de los acusados es el más propenso a romper un matrimonio de años si la tentación es extremadamente atractiva?
+233,rojo,eleccion,¿Quién de aquí perdonaría a un amigo que le robó dinero solo si se lo devuelve con intereses desmedidos?
+234,rojo,eleccion,¿Quién de los presentes tiene la moral más flexible cuando se trata de evadir responsabilidades o impuestos?
+235,rojo,eleccion,¿Quién de los acusados sería capaz de simular una amistad falsa durante años solo por obtener un beneficio profesional?
+236,rojo,eleccion,¿Quién de aquí guarda el resentimiento más profundo y antiguo hacia uno de los miembros de su propia familia?
+237,rojo,eleccion,¿Quién de los presentes dejaría a su pareja de años de la noche a la mañana si se le presenta un multimillonario/a?
+238,rojo,eleccion,¿Quién de los acusados es el más propenso a usar chantaje o chantaje emocional para no ser abandonado?
+239,rojo,eleccion,¿Quién de aquí sabotearía deliberadamente el proyecto de un compañero de trabajo si compiten por la misma plaza?
+240,rojo,eleccion,¿Quién de los presentes es el que tiene la máscara social más perfecta para ocultar una personalidad sumamente oscura?
+241,rojo,ranking,Ordénalos del más capaz de cometer una traición por ambición al más leal a sus principios sin importar el dinero.
+242,rojo,ranking,Ordénalos del que tiene el sentido de la empatía más nulo o frío al más compasivo y humano.
+243,rojo,ranking,Ordénalos del más propenso a guardar rencores que duran toda la vida al que perdona de corazón cualquier agravio.
+244,rojo,ranking,Ordénalos del que respondería con más agresividad física/verbal en un conflicto al más pacífico.
+245,rojo,ranking,Ordénalos del más infiel por venganza emocional al que jamás usaría la infidelidad como desquite.
+246,rojo,ranking,Ordénalos del que tiene la escala de valores más cuestionable al más íntegro e intachable.
+247,rojo,ranking,Ordénalos del que más fácil abandonaría a su grupo de amigos por una pareja tóxica al que nunca descuida su tribu.
+248,rojo,ranking,Ordénalos del más capaz de mentir descaradamente mirando a los ojos al que se delata con la mirada.
+249,rojo,ranking,Ordénalos del más egoísta al tomar decisiones que afectan a todos al más solidario e incluyente.
+250,rojo,ranking,Ordénalos del más propenso a abusar de una posición de poder al líder más humilde y servicial.
+251,rojo,ranking,Ordénalos del que ocultaría un secreto destructivo de un amigo al que lo confrontaría inmediatamente.
+252,rojo,ranking,Ordénalos del más manipulador de las emociones ajenas al más respetuoso con el sentir de los demás.
+253,rojo,ranking,Ordénalos del que tiene la personalidad más narcisista y ególatra al más empático e inclinado a servir.
+254,rojo,ranking,Ordénalos del más propenso a actuar por impulso destructivo al más analítico y frío al medir consecuencias.
+255,rojo,ranking,Ordénalos del que menos valor le da a la lealtad de grupo al que considera la lealtad como su pilar sagrado.
+256,rojo,ranking,Ordénalos del que tiene el historial emocional más caótico y dañino al que construye relaciones sanas y estables.
+257,verde,eleccion,¿Quién de aquí se compraría una chamarra carísima y se le olvidaría colgada en un restaurante al día siguiente?
+258,verde,eleccion,¿Quién es más probable que intente saludar a un famoso o celebridad en la calle y haga un ridículo tremendo?
+259,verde,eleccion,¿Quién de los presentes se tomaría 50 fotos de su comida antes de dejar probar un solo bocado a los demás?
+260,verde,eleccion,¿Quién es más propenso a quedarse viendo videos de cocina a las 3 de la mañana con un hambre voraz?
+261,verde,eleccion,¿Quién de aquí se compraría un coche viejo y destartalado solo porque 'tiene potencial y es un proyecto'?
+262,verde,eleccion,¿Quién de los acusados es el más propenso a perder las llaves de su casa estando adentro de ella?
+263,verde,eleccion,¿Quién es más probable que se equivoque de fecha de cumpleaños de su mejor amigo y lo felicite tarde?
+264,verde,eleccion,¿Quién se comería un chocolate o botana caducada desde hace seis meses con tal de no desperdiciar?
+265,verde,eleccion,¿Quién de aquí se compraría un instrumento musical carísimo con la firme idea de que 'ahora sí va a aprender'?
+266,verde,eleccion,¿Quién es más probable que se quede atrapado en el tráfico por no querer usar una aplicación de mapas?
+267,verde,eleccion,¿Quién llevaría un suéter extra a una fiesta donde todos están en manga corta porque 'nunca se sabe'?
+268,verde,eleccion,¿Quién de los presentes tardaría más en decidir qué película ver en Netflix hasta que se le quitan las ganas?
+269,verde,eleccion,¿Quién es más probable que le hable a sus mascotas con voz de bebé en frente de visitas formales?
+270,verde,eleccion,¿Quién de aquí se pondría a bailar solo en medio de la sala si escucha una canción que le gusta?
+271,verde,eleccion,¿Quién se quedaría dormido viendo una serie y luego se enoja porque su pareja siguió viendo los capítulos?
+272,verde,eleccion,¿Quién de los acusados es el más propenso a subirse a un juego mecánico extremo y arrepentirse al arrancar?
+273,verde,ranking,Ordénalos del que tiene la letra más artística al que parece que escribe jeroglíficos antiguos.
+274,verde,ranking,Ordénalos del más obsesivo con lavar los trastes inmediatamente al que los acumula una semana.
+275,verde,ranking,Ordénalos del que más depende de la tecnología al que podría vivir en el bosque sin electricidad.
+276,verde,ranking,Ordénalos del más propenso a gastar en antojos callejeros al que es sumamente ahorrador con la comida.
+277,verde,ranking,Ordénalos del que tiene el sentido de la moda más clásico al que viste con las tendencias más raras.
+278,verde,ranking,Ordénalos del que se queja más del calor al que sufre más con el frío extremo.
+279,verde,ranking,Ordénalos del que tiene la rutina de sueño más estable al que duerme a horas totalmente locas.
+280,verde,ranking,Ordénalos del más lento para contestar un mensaje de texto al que responde antes de que suene la notificación.
+281,verde,ranking,Ordénalos del que peor maneja las redes sociales al que es un influencer consumado.
+282,verde,ranking,Ordénalos del que más se la pasa tomando fotos de paisajes al que guarda cero fotos en su galería.
+283,verde,ranking,Ordénalos del que tiene el peor apetito por las mañanas al que desayuna como leñador al despertar.
+284,verde,ranking,Ordénalos del que más tarda en escoger qué ponerse para salir al que se pone lo primero que toca.
+285,verde,ranking,Ordénalos del que tiene la risa más contagiosa y escandalosa al que se ríe con total discreción.
+286,verde,ranking,Ordénalos del más impaciente en las filas de espera al que tiene paciencia infinita.
+287,verde,ranking,Ordénalos del que tiene gustos culinarios más extravagantes al que come puras cosas básicas.
+288,verde,ranking,Ordénalos del más propenso a perder el teléfono celular al que nunca se le despega de la mano.
+289,amarillo,eleccion,¿Quién de aquí es el más propenso a dar su opinión no solicitada sobre cómo manejan los demás?
+290,amarillo,eleccion,¿Quién de los acusados inventaría un título nobiliario o profesión falsa para impresionar a extraños?
+291,amarillo,eleccion,¿Quién es más probable que discuta con un cajero de banco aunque sepa que la culpa fue suya?
+292,amarillo,eleccion,¿Quién de aquí se creería una noticia falsa absurda publicada en Facebook y la compartiría orgulloso?
+293,amarillo,eleccion,¿Quién de los presentes se tomaría una crítica laboral constructiva como un ataque personal directo?
+294,amarillo,eleccion,¿Quién es el más propenso a fingir que entendió una referencia cultural o película culta para no verse ignorante?
+295,amarillo,eleccion,¿Quién de los acusados se quejaría de que un servicio es carísimo pero gastó el doble en otra tontería?
+296,amarillo,eleccion,¿Quién de aquí le daría pena ajena a sus amigos por la forma en que coquetea en un antro o bar?
+297,amarillo,eleccion,¿Quién es más probable que se convierta en el líder mandón de un grupo de WhatsApp y termine silenciado?
+298,amarillo,eleccion,¿Quién de los presentes se burlaría de la caída de un desconocido para luego caerse él mismo dos segundos después?
+299,amarillo,eleccion,¿Quién de aquí haría un drama épico si le sirven la comida fría o con un ingrediente que pidió quitar?
+300,amarillo,eleccion,¿Quién es el más propenso a interrumpir a los demás constantemente porque cree que su historia es mejor?
+301,amarillo,eleccion,¿Quién de los acusados presumiría que lee libros intelectuales profundos cuando solo lee tiras cómicas?
+302,amarillo,eleccion,¿Quién de los presentes se pondría a dar explicaciones técnicas aburridas en una fiesta donde nadie preguntó?
+303,amarillo,eleccion,¿Quién de aquí compraría un artículo de lujo falso sabiendo que todos se van a dar cuenta?
+304,amarillo,eleccion,¿Quién de los acusados sería el peor guía de turistas por perder a todo el grupo en la primera esquina?
+305,amarillo,ranking,Ordénalos del más obsesivo con el orden de los libros/películas al que los tiene tirados sin criterio.
+306,amarillo,ranking,Ordénalos del que más exagera sus anécdotas para que suenen impresionantes al que dice las cosas tal cual pasaron.
+307,amarillo,ranking,Ordénalos del que tiene el umbral del dolor más bajo que llora por un rasguño al que aguanta todo estoicamente.
+308,amarillo,ranking,Ordénalos del más competitivo en juegos de mesa infantiles al que le da igual si gana o pierde.
+309,amarillo,ranking,Ordénalos del más critico con la comida de los demás al que come feliz cualquier cosa.
+310,amarillo,ranking,Ordénalos del que más se ofende si no le dan la razón al que acepta sus tropiezos con una sonrisa.
+311,amarillo,ranking,Ordénalos del más propenso a cambiar de opinión según sople el viento al que es terco e inflexible.
+312,amarillo,ranking,Ordénalos del que gasta más dinero en café de cafetería cara al que toma el soluble de tarro.
+313,amarillo,ranking,Ordénalos del más chismoso con la vida amorosa de los famosos al que no conoce a ningún artista.
+314,amarillo,ranking,Ordénalos del más miedoso ante una tormenta eléctrica al que le fascina ver los rayos.
+315,amarillo,ranking,Ordénalos del que tiene el sentido del orden más estricto en el coche al que trae el auto hecho basurero.
+316,amarillo,ranking,Ordénalos del más propenso a dar su opinión política incómoda en cenas familiares al que prefiere callar.
+317,amarillo,ranking,Ordénalos del que más se preocupa por las apariencias físicas al que anda fachoso y despreocupado.
+318,amarillo,ranking,Ordénalos del más exigente al elegir un hotel al que se hospeda en cualquier lugar con tal de dormir.
+319,amarillo,ranking,Ordénalos del que más usa expresiones y modismos modernos al que habla de forma muy tradicional.
+320,amarillo,ranking,Ordénalos del que tiene la paciencia más corta al volante al que maneja con total zen.
+321,naranja,eleccion,¿Quién de los presentes filtraría un secreto que le juraron guardar si eso le da un momento de protagonismo?
+322,naranja,eleccion,¿Quién es más propenso a inventar un noviazgo falso en redes para poner celosa a su ex pareja?
+323,naranja,eleccion,¿Quién de los acusados aceptaría un soborno pequeño de tránsito con tal de ahorrarse la multa y el trámite?
+324,naranja,eleccion,¿Quién de aquí revisaría el historial de navegación de la computadora de su pareja sin su consentimiento?
+325,naranja,eleccion,¿Quién de los presentes fingiría una emergencia médica real o simulada para huir de una cita aburrida?
+326,naranja,eleccion,¿Quién de los acusados es el más propenso a hablar mal de alguien frente al grupo y luego saludarlo con un abrazo cálido?
+327,naranja,eleccion,"¿Quién de aquí se robaría un encendedor, pluma o artículo pequeño de una casa ajena sin querer devolverlo?"
+328,naranja,eleccion,¿Quién de los presentes aceptaría casarse por conveniencia económica si la cantidad de dinero fuera verdaderamente escandalosa?
+329,naranja,eleccion,¿Quién de los acusados es el más propenso a echarle la culpa a un subordinado o compañero de un error propio?
+330,naranja,eleccion,¿Quién de aquí mantendría una amistad por puro interés profesional o social aunque la persona le caiga mal?
+331,naranja,eleccion,¿Quién de los presentes se cambiaría de banqueta o calle para evitar saludar a un conocido pesado?
+332,naranja,eleccion,¿Quién de los acusados es el más propenso a exagerar sus logros profesionales en su currículum de forma descarada?
+333,naranja,eleccion,¿Quién de aquí se quedaría callado viendo cómo cometen una injusticia con tal de no meterse en problemas?
+334,naranja,eleccion,¿Quién de los presentes aceptaría un regalo carísimo de alguien que le tira la onda sabiendo que no le corresponde?
+335,naranja,eleccion,"¿Quién de los acusados es el más propenso a guardar cartas, fotos o regalos de sus ex parejas a escondidas de su actual relación?"
+336,naranja,eleccion,¿Quién de aquí rompería una regla de tránsito peligrosa solo porque lleva prisa y 'nadie lo está viendo'?
+337,naranja,ranking,Ordénalos del más interesado en las apariencias sociales al que le importa muy poco el qué dirán.
+338,naranja,ranking,Ordénalos del más propenso a exagerar los dramas familiares al que prefiere mantener perfil bajo.
+339,naranja,ranking,Ordénalos del que tiene menor lealtad hacia sus antiguos amigos al que conserva amigos de la infancia.
+340,naranja,ranking,Ordénalos del más egoísta al repartir la comida o los bienes al más dadivoso y compartidor.
+341,naranja,ranking,Ordénalos del más rápido para cortar lazos afectivos ante un problema al que lucha hasta el final.
+342,naranja,ranking,Ordénalos del más critico con los defectos físicos ajenos al que acepta a todos sin juzgar.
+343,naranja,ranking,Ordénalos del más propenso a hacer comentarios pasivo-agresivos al que es frontal y directo.
+344,naranja,ranking,Ordénalos del que tiene el criterio más flexible sobre lo que es ético al que es estrictamente recto.
+345,naranja,ranking,Ordénalos del más celoso de su espacio personal y privacidad al que es un libro completamente abierto.
+346,naranja,ranking,Ordénalos del que más se aprovecha de las promociones o errores de cobro al que es honrado a carta cabal.
+347,naranja,ranking,Ordénalos del más propenso a inventar excusas elaboradas para no ir a fiestas al que dice la verdad sin rodeos.
+348,naranja,ranking,Ordénalos del que tiene la memoria más selectiva para recordar solo lo que le conviene al que es honesto al recordar.
+349,naranja,ranking,Ordénalos del que más busca destacar por encima de los demás al que prefiere trabajar en equipo silenciosamente.
+350,naranja,ranking,Ordénalos del más propenso a juzgar la situación económica de los demás al que le es totalmente indiferente.
+351,naranja,ranking,Ordénalos del que tiene peor manejo de la frustración al que mantiene la calma ante el fracaso.
+352,naranja,ranking,Ordénalos del que más oculta sus verdaderos sentimientos por orgullo al que expresa lo que siente sin pena.
+353,rojo,eleccion,¿Quién de los presentes sería capaz de robarle una idea brillante a un amigo y presentarla como suya en el trabajo?
+354,rojo,eleccion,¿Quién es más propenso a fingir un sentimiento de amor profundo por alguien solo por interés económico?
+355,rojo,eleccion,¿Quién de los acusados aceptaría testificar falsamente a favor de un criminal peligroso a cambio de una fuerte suma?
+356,rojo,eleccion,¿Quién de aquí destruyo una relación anterior por pura maldad o aburrimiento y jamás sintió remordimiento?
+357,rojo,eleccion,¿Quién de los presentes sería el primero en abandonar a su propia familia si se presenta una crisis financiera total?
+358,rojo,eleccion,¿Quién de los acusados guarda el secreto más oscuro y destructivo sobre el pasado de alguien de esta mesa?
+359,rojo,eleccion,¿Quién de aquí traicionaría la confianza de su mejor amigo de toda la vida por quedarse con la pareja del otro?
+360,rojo,eleccion,¿Quién de los presentes es el más propenso a manipular psicológicamente a su pareja para aislarla de sus amigos?
+361,rojo,eleccion,¿Quién de los acusados sería capaz de vender pertenencias de un familiar fallecido a sus espaldas por dinero rápido?
+362,rojo,eleccion,¿Quién de aquí ha sentido un placer genuino al enterarse de la desgracia o ruina de un rival personal?
+363,rojo,eleccion,¿Quién de los presentes aceptaría un acuerdo de confidencialidad para encubrir un delito grave a cambio de inmunidad?
+364,rojo,eleccion,¿Quién de los acusados es el que tiene la catadura moral más baja y flexible de todos los presentes?
+365,rojo,eleccion,¿Quién de aquí sabotearía el matrimonio de un hermano o familiar cercano por rencor o envidia oculta?
+366,rojo,eleccion,¿Quién de los presentes tiene la capacidad de mirar a los ojos a alguien y mentirle con absoluta frialdad?
+367,rojo,eleccion,¿Quién de los acusados sería capaz de culpar a un inocente de un fraude financiero para salvar su propio patrimonio?
+368,rojo,eleccion,¿Quién de aquí consideras que es una auténtica bomba de tiempo emocional a punto de destruir su entorno?
+369,rojo,ranking,Ordénalos del más capaz de cometer una vileza por dinero al más incorruptible ante cualquier fortuna.
+370,rojo,ranking,Ordénalos del que tiene la malicia más calculadora al que actúa con total ingenuidad y nobleza.
+371,rojo,ranking,Ordénalos del que tiene el historial de traiciones más pesado al que jamás le ha fallado a nadie.
+372,rojo,ranking,Ordénalos del más capaz de destruir una amistad por orgullo al que tragaría su orgullo por salvar un lazo.
+373,rojo,ranking,Ordénalos del más despiadado al ajustar cuentas pendientes al que prefiere dejar ir y perdonar.
+374,rojo,ranking,Ordénalos del que tiene los principios morales más huecos y moldeables al que tiene una ética inquebrantable.
+375,rojo,ranking,Ordénalos del más propenso a usar la intimidad de otros como arma de chantaje al más respetuoso absoluto.
+376,rojo,ranking,Ordénalos del que tiene la personalidad más fría y calculadora al más cálido y pasional.
+377,rojo,ranking,Ordénalos del que menos remordimiento siente al hacer daño al que carga culpas eternas por errores mínimos.
+378,rojo,ranking,Ordénalos del más capaz de pisotear a los demás para subir de puesto al que asciende con mérito limpio.
+379,rojo,ranking,Ordénalos del que tiene el rencor más oscuro y duradero al que olvida agravios graves con facilidad.
+380,rojo,ranking,Ordénalos del más propenso a la infidelidad sistemática y serial al que es monógamo por convicción sagrada.
+381,rojo,ranking,Ordénalos del que tiene la máscara social más falsa y peligrosa al que es totalmente genuino aunque duela.
+382,rojo,ranking,Ordénalos del más capaz de abandonar a su suerte a un aliado en desgracia al que daría la vida por los suyos.
+383,rojo,ranking,Ordénalos del que tiene el criterio más mezquino y egoísta al que es un ser profundamente generoso.
+384,rojo,ranking,Ordénalos del que lideraría un complot a espaldas del grupo al que sería incapaz de traicionar la tribu.
+385,verde,eleccion,¿Quién de aquí se compraría una crema o producto de belleza carísimo porque vio que un influencer lo recomendó?
+386,verde,eleccion,¿Quién es más probable que intente servirse agua o café y tire la mitad fuera del vaso por andar distraído?
+387,verde,eleccion,¿Quién de los presentes tardaría más tiempo en darse cuenta de que trae la etiqueta o el precio pegado en la ropa?
+388,verde,eleccion,¿Quién es más propenso a mandar un mensaje al grupo equivocado y desear que se lo trague la tierra?
+389,verde,eleccion,¿Quién de aquí compraría una bicicleta estática o caminadora solo para terminar usándola como perchero?
+390,verde,eleccion,¿Quién de los acusados es el más propenso a asustarse con el timbre de su propia casa cuando no espera a nadie?
+391,verde,eleccion,¿Quién es más probable que intente abrir la puerta de su casa presionando el control remoto del coche?
+392,verde,eleccion,¿Quién se comería las papas francesas del plato de su pareja argumentando que 'solo quería probar una'?
+393,verde,eleccion,¿Quién de aquí se compraría un termo térmico carísimo y lo olvidaría en el primer Uber que aborde?
+394,verde,eleccion,¿Quién es más probable que se quede atrapado en el elevador y sea el primero en entrar en pánico cómico?
+395,verde,eleccion,¿Quién llevaría un bote gigante de bloqueador solar a una carne asada de tarde solo por si acaso?
+396,verde,eleccion,¿Quién de los presentes tardaría más en notar que trae comida entre los dientes hasta que se ve al espejo en su casa?
+397,verde,eleccion,¿Quién es más probable que le ponga un nombre extremadamente humano y formal a una mascota pequeñita?
+398,verde,eleccion,¿Quién de aquí se pondría a cantar a todo pulmón en el auto sin darse cuenta de que trae la ventana abajo en un alto?
+399,verde,eleccion,¿Quién se quedaría viendo una serie completa en un idioma que no entiende bien solo porque no supo poner los subtítulos?
+400,verde,eleccion,¿Quién de los acusados es el más propenso a romper el papel de regalo de forma impecable para guardarlo y reusarlo?
+401,verde,ranking,Ordénalos del que tiene los peores reflejos atrapando cosas en el aire al que tiene manos de portero profesional.
+402,verde,ranking,Ordénalos del más obsesivo con lavar el auto cada semana al que lo lava únicamente cuando llueve.
+403,verde,ranking,Ordénalos del que más depende de traer audífonos puestos todo el día al que prefiere el silencio total.
+404,verde,ranking,Ordénalos del más propenso a pedir salsa picante en exceso al que se enchila con la pimienta.
+405,verde,ranking,Ordénalos del que tiene el escritorio de la computadora más retacado de archivos al que lo tiene impecable.
+406,verde,ranking,Ordénalos del que se queja más por caminar tres cuadras al que le encanta andar a pie por todos lados.
+407,verde,ranking,Ordénalos del que tiene la rutina de cuidado facial/personal más larga al que solo se lava la cara con agua.
+408,verde,ranking,Ordénalos del más lento para terminar de comer su plato al que devora la comida en tres minutos.
+409,verde,ranking,Ordénalos del que peor canta el himno o canciones patrias al que se sabe todas las letras a la perfección.
+410,verde,ranking,Ordénalos del que más se la pasa acumulando tazas de café al que usa la misma taza de toda la vida.
+411,verde,ranking,Ordénalos del que tiene el peor sentido del ritmo bailando al que se adueña de la pista de baile.
+412,verde,ranking,Ordénalos del que más tarda en decidir qué cenar en una app al que pide lo mismo de siempre en 10 segundos.
+413,verde,ranking,Ordénalos del que tiene el estornudo más escandaloso que asusta al vecindario al que estornuda bajito.
+414,verde,ranking,Ordénalos del más impaciente cuando el internet se traba tres segundos al que espera con calma total.
+415,verde,ranking,Ordénalos del que tiene gustos más infantiles en botanas al que consume puros snacks gourmet.
+416,verde,ranking,Ordénalos del más propenso a romper la pantalla de su celular al que cuida su teléfono como hueso de santo.
+417,amarillo,eleccion,¿Quién de aquí es el más propenso a mandar un audio criticando a alguien exactamente a la persona que estaba criticando?
+418,amarillo,eleccion,¿Quién de los acusados fingiría que es pariente cercano de alguien importante para conseguir pase VIP a un evento?
+419,amarillo,eleccion,¿Quién es más probable que pida una ensalada super ligera y luego se coma la mitad de la pizza de su vecino?
+420,amarillo,eleccion,¿Quién de aquí daría una indicación vial con absoluta seguridad a pesar de no tener idea de dónde estamos?
+421,amarillo,eleccion,¿Quién de los presentes se molestaría más si en su cumpleaños le hacen una broma ligera frente a todos?
+422,amarillo,eleccion,¿Quién es el más propenso a presumir que 'él ya sabía que eso iba a pasar' después de que ya ocurrió el evento?
+423,amarillo,eleccion,¿Quién de los acusados se quejaría en redes sociales de un mal servicio público buscando que se haga viral?
+424,amarillo,eleccion,¿Quién de aquí usaría los perfumes o lociones caras de su compañero de cuarto sin pedir permiso?
+425,amarillo,eleccion,¿Quién es más probable que exagere un dolor leve para que lo consientan y le hagan los mandados del día?
+426,amarillo,eleccion,¿Quién de los presentes se quedaría viendo feo a alguien que habla por teléfono en voz alta en el cine?
+427,amarillo,eleccion,¿Quién de aquí cancelaría un plan grupal argumentando 'trabajo urgente' cuando en realidad jugará videojuegos?
+428,amarillo,eleccion,¿Quién es el más propenso a comprar algo carísimo solo para tomarle foto y subirlo a sus redes y luego devolverlo?
+429,amarillo,eleccion,¿Quién de los acusados presumiría que es un catador experto de vino cuando solo distingue entre tinto y blanco?
+430,amarillo,eleccion,¿Quién de los presentes se metería a la conversación de dos desconocidos para corregirles un dato histórico?
+431,amarillo,eleccion,¿Quién de aquí compraría ropa una talla más chica jurando que 'ya va a bajar de peso el próximo mes'?
+432,amarillo,eleccion,¿Quién de los acusados sería el peor compañero de cuarto por dejar los platos sucios durante días?
+433,amarillo,ranking,Ordénalos del más mañoso para aceptar que se equivocó en un argumento al que reconoce su error al instante.
+434,amarillo,ranking,Ordénalos del que más se fija en la marca de la ropa ajena al que le da igual cómo se vista la gente.
+435,amarillo,ranking,Ordénalos del que tiene la paciencia más corta con los niños al que tiene madera de educador infantil.
+436,amarillo,ranking,Ordénalos del más competitivo en deportes casuales al que juega por pura convivencia relajada.
+437,amarillo,ranking,Ordénalos del más propenso a hacer berrinche por perder su lugar de estacionamiento al que busca otro zen.
+438,amarillo,ranking,Ordénalos del que más se molesta cuando le cambian el plato o restaurante al que se adapta a todo.
+439,amarillo,ranking,Ordénalos del más propenso a dar sermones de vida sin que se los pidan al que respeta el proceso ajeno.
+440,amarillo,ranking,Ordénalos del que más dinero gasta en coleccionables o hobbies raros al que gasta solo en lo indispensable.
+441,amarillo,ranking,Ordénalos del más chismoso sobre la vida de los vecinos al que no sabe ni quién vive al lado.
+442,amarillo,ranking,Ordénalos del más miedoso para subirse a atracciones de parque al más extremo y buscador de adrenalina.
+443,amarillo,ranking,Ordénalos del que tiene el coche más desordenado y lleno de basura al que trae el auto como de agencia.
+444,amarillo,ranking,Ordénalos del más propenso a meterse en debates de política en redes al que bloquea todo contenido divisivo.
+445,amarillo,ranking,Ordénalos del que más cuida su imagen pública al que andaría en chanclas en cualquier lugar.
+446,amarillo,ranking,Ordénalos del más exigente con la puntualidad ajena al que siempre pide tolerancia para sus retrasos.
+447,amarillo,ranking,Ordénalos del que usa más filtro en sus fotos al que sube todo al natural sin retoque.
+448,amarillo,ranking,Ordénalos del que más se altera cuando el tráfico no avanza al que aprovecha para oír podcasts o música.
+449,naranja,eleccion,¿Quién de los presentes aceptaría quedarse con un cambio equivocado a su favor en una tienda si la cantidad es alta?
+450,naranja,eleccion,¿Quién es más propenso a enviarle un mensaje coqueto 'por equivocación' a la persona que le gusta para romper el hielo?
+451,naranja,eleccion,¿Quién de los acusados inventaría que tiene un compromiso familiar trágico para no ir al baby shower o boda de un conocido?
+452,naranja,eleccion,¿Quién de aquí le leería las conversaciones de WhatsApp a su amigo si este deja su teléfono desbloqueado en la mesa?
+453,naranja,eleccion,¿Quién de los presentes fingiría estar super borracho/a para justificarse de un comentario pesado o coqueto que soltó?
+454,naranja,eleccion,¿Quién de los acusados es el más propenso a hablar mal del trabajo de un colega para quedarse con su proyecto?
+455,naranja,eleccion,¿Quién de aquí aceptaría un boleto para un viaje todo pagado sabiendo que la persona que lo invita quiere algo más?
+456,naranja,eleccion,¿Quién de los presentes sería el primero en borrar evidencia comprometedora de su celular si la policía toca la puerta?
+457,naranja,eleccion,¿Quién de los acusados ha sentido envidia real y profunda por el coche o casa nueva de alguno de los presentes?
+458,naranja,eleccion,¿Quién de aquí es el más propenso a mantener contacto con una pareja tóxica solo por la química en la intimidad?
+459,naranja,eleccion,¿Quién de los presentes cambiaría totalmente su postura ética en una discusión solo para no quedar como el 'malo'?
+460,naranja,eleccion,¿Quién de los acusados aceptaría un regalo carísimo de un cliente o proveedor a espaldas de su propio jefe?
+461,naranja,eleccion,¿Quién de aquí inventaría un rumor suave sobre sí mismo para generar misterio e interés en el grupo?
+462,naranja,eleccion,¿Quién de los presentes es el más propenso a abandonar un grupo de amigos en cuanto empieza a andar de novio/a?
+463,naranja,eleccion,¿Quién de los acusados guardaría fotos de su ex en una carpeta oculta con contraseña en su computadora?
+464,naranja,eleccion,¿Quién de aquí manejaría a exceso de velocidad en una zona escolar solo porque no ve patrullas cerca?
+465,naranja,ranking,Ordénalos del más influenciable por lo que digan las mamás/papás sobre su pareja al más independiente.
+466,naranja,ranking,Ordénalos del más propenso a armar escenitas de celos en fiestas al que maneja la seguridad total en su relación.
+467,naranja,ranking,Ordénalos del que tiene la moral más moldeable según la conveniencia al que mantiene principios firmes.
+468,naranja,ranking,Ordénalos del más resentido cuando no lo invitan a un plan al que le da exactamente igual.
+469,naranja,ranking,Ordénalos del más mentiroso piadoso en temas de pareja al que dice la verdad sin anestesia.
+470,naranja,ranking,Ordénalos del más critico con la vida financiera ajena al que no juzga los bolsillos de nadie.
+471,naranja,ranking,Ordénalos del más propenso a usar la culpa para conseguir lo que quiere al que pide las cosas directamente.
+472,naranja,ranking,Ordénalos del que peor guarda un secreto delicado de trabajo al guardián más discreto y profesional.
+473,naranja,ranking,Ordénalos del más propenso a cambiar de personalidad según el grupo de gente con el que esté al más auténtico.
+474,naranja,ranking,Ordénalos del que más presume sus viajes y lujos en redes al que viaja en total discreción.
+475,naranja,ranking,Ordénalos del que peor tolera el éxito laboral de sus amigos al que se alegra genuinamente.
+476,naranja,ranking,Ordénalos del más propenso a dar justificaciones absurdas cuando llega tarde al que asume su falta.
+477,naranja,ranking,Ordénalos del que más oculta sus pasados oscuros al que habla de sus errores con naturalidad.
+478,naranja,ranking,Ordénalos del más egoísta con sus pertenencias o herramientas al que presta todo sin dudar.
+479,naranja,ranking,Ordénalos del que peor reacciona a una ruptura amorosa al que pasa la página con madurez.
+480,naranja,ranking,Ordénalos del más propenso a hablar a espaldas de la familia política al que los respeta impecablemente.
+481,rojo,eleccion,¿Quién de los presentes sería capaz de dar un testimonio falso en la policía para librar a un amigo de la cárcel?
+482,rojo,eleccion,¿Quién es más propenso a mantener una relación amorosa paralela con alguien del entorno laboral cercano?
+483,rojo,eleccion,¿Quién de los acusados aceptaría un trabajo donde tenga que despedir masivamente a gente honesta sin remordimiento?
+484,rojo,eleccion,¿Quién de aquí filtraría información confidencial de un conocido si eso le garantiza un beneficio económico enorme?
+485,rojo,eleccion,¿Quién de los presentes sería el primero en romper un juramento de confidencialidad médica o profesional por chisme?
+486,rojo,eleccion,¿Quién de los acusados mantendría una amistad falsa con alguien que odia profundamente solo por posición social?
+487,rojo,eleccion,¿Quién de aquí sería capaz de borrar un archivo crucial del trabajo de un colega para hacerle quedar mal?
+488,rojo,eleccion,¿Quién de los presentes ha sentido tentación real de cometer un fraude financiero si supiera que es indetectable?
+489,rojo,eleccion,¿Quién de los acusados sería el más propenso a abandonar a su pareja de años si esta entra en una enfermedad grave prolongada?
+490,rojo,eleccion,¿Quién de aquí le mentiría bajo juramento a un juez si la vida o reputación de su hermano estuviera en juego?
+491,rojo,eleccion,¿Quién de los presentes consideras que tiene el corazón más frío a la hora de romper una relación de años sin dar explicaciones?
+492,rojo,eleccion,¿Quién de los acusados sería capaz de fingir una conversión religiosa o cambio moral solo para ganarse a unos suegros ricos?
+493,rojo,eleccion,¿Quién de aquí traicionaría la confianza de su socio comercial por quedarse con el 100% de las ganancias?
+494,rojo,eleccion,¿Quién de los presentes es el más propenso a guardar un secreto siniestro sobre un delito menor que presenció?
+495,rojo,eleccion,¿Quién de los acusados sería capaz de usar a sus propios hijos o familiares como escudo emocional en una discusión destructiva?
+496,rojo,eleccion,¿Quién de aquí tiene la personalidad más fría y manipuladora cuando se trata de obtener una herencia o bien material?
+497,rojo,ranking,Ordénalos del más capaz de traicionar una causa noble por dinero al más fiel a sus ideales éticos.
+498,rojo,ranking,Ordénalos del que tiene el sentido de la piedad más nulo al más misericordioso e indulgente.
+499,rojo,ranking,Ordénalos del más propenso a guardar rencores vengativos por décadas al que sana sus heridas con rapidez.
+500,rojo,ranking,Ordénalos del que respondería con la peor frialdad emocional ante una tragedia ajena al más empático.
+501,rojo,ranking,Ordénalos del más infiel por aburrimiento o rutina al que busca resolver los problemas de pareja antes de buscar fuera.
+502,rojo,ranking,Ordénalos del que tiene el código de honor más frágil y moldeable al que tiene una lealtad a toda prueba.
+503,rojo,ranking,Ordénalos del más propenso a usar secretos íntimos para dañar en una pelea al que respeta la privacidad ajena siempre.
+504,rojo,ranking,Ordénalos del que tiene el comportamiento más despiadado en ambientes competitivos al más solidario.
+505,rojo,ranking,Ordénalos del que siente menos culpa tras decir una mentira grave al que no puede ni dormir tras una pequeña falsedad.
+506,rojo,ranking,Ordénalos del más dispuesto a pisotear los derechos de otros para avanzar al que busca el bien común.
+507,rojo,ranking,Ordénalos del que oculta los pensamientos más oscuros y destructivos al que tiene una mente limpia e inocente.
+508,rojo,ranking,Ordénalos del más propenso a la infidelidad premeditada y calculada al monógamo más convencido.
+509,rojo,ranking,Ordénalos del que tiene la doble moral más marcada al que aplica los mismos estándares para sí y para los demás.
+510,rojo,ranking,Ordénalos del que abandonaría primero el barco en una crisis grupal grave al que se queda hasta el último segundo.
+511,rojo,ranking,Ordénalos del que tiene el criterio más mezquino al juzgar los errores ajenos al más indulgente y comprensivo.
+512,rojo,ranking,Ordénalos del más propenso a liderar una traición dentro del grupo al más leal y protector de la tribu.
+513,verde,eleccion,¿Quién de aquí iría a la papelería por una pluma y terminaría comprando tres libretas que jamás va a usar?
+514,verde,eleccion,¿Quién es más probable que abra una lata de refresco y se le derrame entera en los pantalones por abrirla agitada?
+515,verde,eleccion,¿Quién de los presentes se tomaría 10 minutos para elegir el filtro perfecto para una foto de un café?
+516,verde,eleccion,¿Quién es más propenso a poner la alarma AM en lugar de PM y quedarse dormido para un compromiso importante?
+517,verde,eleccion,¿Quién de aquí se compraría una caminadora o bicicleta y la terminaría vendiendo como 'seminueva con cero uso'?
+518,verde,eleccion,¿Quién de los acusados es el más propenso a asustarse si un perro pequeño le ladra de repente en la calle?
+519,verde,eleccion,¿Quién es más probable que intente abrir un empaque con los dientes y termine lastimándose un labio?
+520,verde,eleccion,¿Quién se comería el queso de la pizza de su amigo si este se distrae dos segundos hablando?
+521,verde,eleccion,¿Quién de aquí se compraría unos lentes de sol extravagantes que solo usará para una foto de vacaciones?
+522,verde,eleccion,¿Quién es más probable que se quede atrapado en una puerta giratoria por dudar si entrar o salir?
+523,verde,eleccion,¿Quién llevaría un bote gigante de gel antibacterial y se lo ofrecería a todos cada cinco minutos?
+524,verde,eleccion,¿Quién de los presentes tardaría más en notarse una mancha de salsa en la playera durante toda la fiesta?
+525,verde,eleccion,¿Quién es más probable que intente arreglar un aparato electrónico dándole un golpe seco como en los 90?
+526,verde,eleccion,¿Quién de aquí se pondría a cantar el coro de una canción comercial que se le pegó todo el día?
+527,verde,eleccion,¿Quién se quedaría dormido en el transporte público y se pasaría cinco estaciones de su destino?
+528,verde,eleccion,¿Quién de los acusados es el más propenso a guardar las bolsas de regalo de los cumpleaños para reusarlas?
+529,verde,ranking,Ordénalos del que tiene peor pulso al intentar tomar una foto panorámica al que parece fotógrafo profesional.
+530,verde,ranking,Ordénalos del más obsesivo con limpiar la pantalla de su celular al que la trae llena de huellas y grasa.
+531,verde,ranking,Ordénalos del que más depende de traer chicles/pastillas de menta al que jamás trae nada.
+532,verde,ranking,Ordénalos del más propenso a pedir la comida sin verduras al que se come absolutamente todo el plato.
+533,verde,ranking,"Ordénalos del que tiene el correo electrónico con 10,000 mensajes sin leer al que lo tiene en cero absoluto."
+534,verde,ranking,Ordénalos del que se queja más del viento o despeinado al que andaría despeinado sin pena alguna.
+535,verde,ranking,Ordénalos del que tiene la colección de zapatos más exagerada al que solo usa los mismos dos pares.
+536,verde,ranking,Ordénalos del más lento para bajar las escaleras al que las baja corriendo como si llevara prisa.
+537,verde,ranking,Ordénalos del que peor recuerda las letras de las canciones cantando inventado al que se sabe el disco entero.
+538,verde,ranking,Ordénalos del que acumula más envases vacíos en su cuarto/oficina al que tira todo inmediatamente.
+539,verde,ranking,Ordénalos del que tiene la risa más silenciosa al que suelta una carcajada que retumba en todo el lugar.
+540,verde,ranking,Ordénalos del más impaciente cuando pide comida a domicilio al que espera una hora sin revisar la app.
+541,verde,ranking,Ordénalos del que tiene los gustos más raros en botanas de cine al que pide las palomitas tradicionales.
+542,verde,ranking,Ordénalos del más propenso a perder la cartera dentro de su propia mochila al que trae todo ordenado.
+543,verde,ranking,Ordénalos del que tiene las manos más frías todo el tiempo al que siempre trae las manos calientes.
+544,verde,ranking,Ordénalos del que tarda más en aprenderse las reglas de un juego de mesa al que las capta a la primera.
+545,amarillo,eleccion,¿Quién de aquí es el más propenso a subir una foto donde él sale increíble pero sus amigos salen fatales?
+546,amarillo,eleccion,¿Quién de los acusados fingiría que conoce a un artista famoso en persona para impresionar a un grupo?
+547,amarillo,eleccion,¿Quién es más probable que pida prestada una prenda de vestir y la devuelva con una mancha jurando que 'así estaba'?
+548,amarillo,eleccion,¿Quién de aquí daría un remedio casero absurdo para una enfermedad seria con una confianza absoluta?
+549,amarillo,eleccion,¿Quién de los presentes se enojaría más si le ganan la última rebanada del pastel de su propio cumpleaños?
+550,amarillo,eleccion,¿Quién es el más propenso a presumir que 'él no ve televisión ni series' para sonar superior o intelectual?
+551,amarillo,eleccion,¿Quién de los acusados se quejaría de una multa de tránsito cuando era evidente que cometió la infracción?
+552,amarillo,eleccion,¿Quién de aquí usaría los audífonos de otra persona sin pedir permiso y los dejaría llenos de cera?
+553,amarillo,eleccion,¿Quién es más probable que invente una historia dramática para no dar raid o aventón a alguien a su casa?
+554,amarillo,eleccion,¿Quién de los presentes se quedaría viendo con desaprobación a alguien que no cede el asiento en el camión?
+555,amarillo,eleccion,¿Quién de aquí haría una berrinche si en un restaurante no le dan mesa junto a la ventana o terraza?
+556,amarillo,eleccion,¿Quién es el más propenso a dormirse durante una platica seria de presupuesto o finanzas familiares?
+557,amarillo,eleccion,¿Quién de los acusados compraría una herramienta profesional super cara solo para colgar un cuadro torcido?
+558,amarillo,eleccion,¿Quién de los presentes se metería a opilar sobre la vida sentimental de una pareja ajena sin conocerlos bien?
+559,amarillo,eleccion,¿Quién de aquí diría que es 'alérgico' a un alimento simplemente porque no le gusta el sabor?
+560,amarillo,eleccion,¿Quién de los acusados sería el peor compañero de viaje por querer controlar cada minuto del itinerario?
+561,amarillo,ranking,Ordénalos del más propenso a hacer berrinche por perder en videojuegos al que felicita al ganador.
+562,amarillo,ranking,Ordénalos del que más se la pasa revisando el espejo antes de salir al que no se ve ni una sola vez.
+563,amarillo,ranking,Ordénalos del que tiene la paciencia más corta con el mal servicio en restaurantes al que espera tranquilo.
+564,amarillo,ranking,Ordénalos del más competitivo jugando turista/monopoly al que le regala sus propiedades a otros.
+565,amarillo,ranking,Ordénalos del más propenso a quejarse del clima haga frío o calor al que siempre está conforme.
+566,amarillo,ranking,Ordénalos del que más se molesta cuando le interrumpen su siesta al que despierta de buenas sin problema.
+567,amarillo,ranking,Ordénalos del más propenso a criticar los gustos de cine ajenos al que respeta cualquier película.
+568,amarillo,ranking,Ordénalos del que gasta más dinero en suscripciones digitales que no usa al que solo paga lo básico.
+569,amarillo,ranking,Ordénalos del más chismoso con los secretos de la oficina/trabajo al que no se entera de nada en su empleo.
+570,amarillo,ranking,Ordénalos del más miedoso para subirse a un vuelo con turbulencia al que se duerme en pleno despegue.
+571,amarillo,ranking,Ordénalos del que tiene la recámara más desordenada al que tiene todo doblado por colores.
+572,amarillo,ranking,Ordénalos del más propenso a meterse en discusiones de futbol al que no sigue ningún deporte.
+573,amarillo,ranking,Ordénalos del que más cuida su dieta en reuniones al que rompe la dieta con todo lo que haya.
+574,amarillo,ranking,Ordénalos del más exigente con la temperatura del aire acondicionado al que se adapta a como esté.
+575,amarillo,ranking,Ordénalos del que usa más emoticones y stickers al mandar mensajes al que escribe puro texto plano.
+576,amarillo,ranking,Ordénalos del que más se altera cuando pierde el camión/transporte al que espera con serenidad el siguiente.
+577,naranja,eleccion,¿Quién de los presentes aceptaría quedarse con un objeto olvidado de valor en su coche si nadie lo reclama en dos días?
+578,naranja,eleccion,¿Quién es más propenso a stalkear las cuentas de los amigos de su pareja para ver si le dan 'me gusta' a algo sospechoso?
+579,naranja,eleccion,¿Quién de los acusados inventaría un chisme suave sobre un compañero para desviar la atención de un error propio?
+580,naranja,eleccion,¿Quién de aquí revisaría los chats archivados o eliminados del celular de su pareja si tuviera la clave?
+581,naranja,eleccion,¿Quién de los presentes fingiría un mareo o malestar para salirse de una reunión familiar aburrida?
+582,naranja,eleccion,¿Quién de los acusados es el más propenso a atribuirse el mérito de una idea que se le ocurrió a alguien más en grupo?
+583,naranja,eleccion,¿Quién de aquí aceptaría una invitación a cenar solo porque sabe que la otra persona va a pagar todo?
+584,naranja,eleccion,¿Quién de los presentes sería el primero en revisar la cartera de un amigo si la deja sobre la mesa al ir al baño?
+585,naranja,eleccion,¿Quién de los acusados ha sentido envidia de la relación de pareja de algún amigo cercano de esta mesa?
+586,naranja,eleccion,¿Quién de aquí es el más propenso a volver con una ex pareja solo para no pasar el fin de semana a solas?
+587,naranja,eleccion,¿Quién de los presentes cambiaría de bando o equipo en una discusión si ve que la mayoría está en su contra?
+588,naranja,eleccion,¿Quién de los acusados aceptaría dinero de un político o figura cuestionable con tal de resolver un problema propio?
+589,naranja,eleccion,¿Quién de aquí inventaría una excusa laboral para no asistir al velorio o evento triste de un conocido no tan cercano?
+590,naranja,eleccion,¿Quién de los presentes es el más propenso a dejar de hablarle a un amigo por semanas por un enojo insignificante?
+591,naranja,eleccion,¿Quién de los acusados guardaría capturas de pantalla comprometedoras de sus amigos por si las necesita en un futuro?
+592,naranja,eleccion,¿Quién de aquí pasaría por alto una falta de respeto leve de su jefe solo por miedo a perder su bono anual?
+593,naranja,ranking,Ordénalos del más influenciable por las críticas de sus suegros al que le da igual lo que piense la familia política.
+594,naranja,ranking,Ordénalos del más propenso a armar berrinches por celos de amistad al que entiende que los amigos tienen más gente.
+595,naranja,ranking,Ordénalos del que tiene la ética laboral más cuestionable al que es un trabajador intachable.
+596,naranja,ranking,Ordénalos del más resentido cuando no lo toman en cuenta en un grupo al que no le afecta en nada.
+597,naranja,ranking,Ordénalos del más mentiroso al justificar sus faltas o retrasos al que dice la verdad por penosa que sea.
+598,naranja,ranking,Ordénalos del más critico con los estilos de crianza de los demás al que no se mete en la vida familiar ajena.
+599,naranja,ranking,Ordénalos del más propenso a usar el sarcasmo para herir sutilmente al que se expresa con amabilidad.
+600,naranja,ranking,Ordénalos del que peor guarda un secreto de negocios al socio más leal y discreto.
+601,naranja,ranking,Ordénalos del que más se transforma según la gente con la que esté al que mantiene su esencia única.
+602,naranja,ranking,Ordénalos del que más presuntuoso es con su salario o ingresos al que mantiene sus finanzas en absoluta reserva.
+603,naranja,ranking,Ordénalos del que peor soporta que sus amigos progresen más rápido al que celebra el éxito ajeno de corazón.
+604,naranja,ranking,Ordénalos del más propenso a inventar pretextos para no prestar dinero al que dice abiertamente que no puede.
+605,naranja,ranking,Ordénalos del que más oculta sus fracasos personales al que habla de sus tropiezos con sentido del humor.
+606,naranja,ranking,Ordénalos del más egoísta al elegir el destino de un viaje grupal al que busca el consenso de todos.
+607,naranja,ranking,Ordénalos del que peor reacciona a una crítica de su desempeño al que escucha y busca mejorar.
+608,naranja,ranking,Ordénalos del más propenso a hablar mal de sus ex parejas en público al que mantiene caballerosidad/respeto.
+609,rojo,eleccion,¿Quién de los presentes sería capaz de dar información falsa para arruinarle un ascenso laboral a un enemigo personal?
+610,rojo,eleccion,¿Quién es más propenso a mantener una relación paralela en secreto con la expareja de un conocido lejano?
+611,rojo,eleccion,¿Quién de los acusados aceptaría un puesto de trabajo sabiendo que desplazó injustamente a alguien con más necesidad?
+612,rojo,eleccion,¿Quién de aquí revelaría un secreto destructivo de un amigo si se lo piden en un interrogatorio donde él no corre peligro?
+613,rojo,eleccion,¿Quién de los presentes sería el primero en encubrir una infidelidad de un amigo cercano sabiendo que afecta a una familia?
+614,rojo,eleccion,¿Quién de los acusados mantendría una relación con alguien solo por el estatus y prestigio que su apellido le da?
+615,rojo,eleccion,¿Quién de aquí sería capaz de dejar una deuda fuerte a nombre de otra persona con tal de salir del apuro?
+616,rojo,eleccion,¿Quién de los presentes ha sentido la tentación real de sabotear la felicidad de un rival por pura envidia?
+617,rojo,eleccion,¿Quién de los acusados sería el más propenso a abandonar un negocio en crisis dejando toda la responsabilidad a su socio?
+618,rojo,eleccion,¿Quién de aquí mentiría ante su propia familia sobre un tema grave con tal de no perder una herencia sustanciosa?
+619,rojo,eleccion,¿Quién de los presentes consideras que tiene la frialdad necesaria para cortar una amistad de 20 años en una sola tarde?
+620,rojo,eleccion,¿Quién de los acusados sería capaz de fingir una enfermedad trágica para conmover a su pareja y evitar un divorcio?
+621,rojo,eleccion,¿Quién de aquí traicionaría un pacto de caballeros si la recompensa económica fuera mayor a lo prometido?
+622,rojo,eleccion,¿Quién de los presentes es el más propenso a guardar un resentimiento destructivo y vengarlo años después?
+623,rojo,eleccion,¿Quién de los acusados sería capaz de usar información confidencial de un amigo para chantajearlo sutilmente?
+624,rojo,eleccion,¿Quién de aquí tiene la personalidad más narcisista y calculadora cuando se trata de sus ambiciones personales?
+625,rojo,ranking,Ordénalos del más capaz de traicionar los valores de su familia por ambición al que es leal a su sangre ante todo.
+626,rojo,ranking,Ordénalos del que tiene la capacidad de empatía más fría ante el sufrimiento ajeno al más piadoso.
+627,rojo,ranking,Ordénalos del más propenso a guardar odios ocultos hacia la gente cercana al que es transparente con sus afectos.
+628,rojo,ranking,Ordénalos del que respondería con mayor crueldad verbal en una pelea al que cuida las palabras para no herir de más.
+629,rojo,ranking,Ordénalos del más infiel por pura oportunidad sin afecto al que valora la fidelidad por encima de cualquier tentación.
+630,rojo,ranking,Ordénalos del que tiene los límites morales más borrosos e inestables al que tiene una línea de conducta inquebrantable.
+631,rojo,ranking,Ordénalos del más propenso a ventilar intimidades de otros para ganar discusiones al que guarda secretos bajo llave.
+632,rojo,ranking,Ordénalos del que actúa con mayor frialdad al romper corazones al que sufre al tener que terminar una relación.
+633,rojo,ranking,Ordénalos del que siente menos remordimiento tras cometer un acto egoísta al que pide perdón y busca reparar.
+634,rojo,ranking,Ordénalos del más dispuesto a pisotear el trabajo ajeno por destacar al que avanza con esfuerzo propio.
+635,rojo,ranking,Ordénalos del que oculta las intenciones más convenencieras al que se acerca a la gente con nobleza genuina.
+636,rojo,ranking,Ordénalos del más propenso a la infidelidad premeditada y oculta por años al monógamo más íntegro.
+637,rojo,ranking,Ordénalos del que tiene la personalidad más manipuladora en privado al más sincero y transparente.
+638,rojo,ranking,Ordénalos del que rompería una promesa sagrada con mayor facilidad al que cumple su palabra a costa de todo.
+639,rojo,ranking,Ordénalos del que tiene el criterio más cruel al juzgar las debilidades ajenas al más empático y comprensivo.
+640,rojo,ranking,Ordénalos del más propenso a liderar un movimiento en contra de un amigo al que defiende a su tribu a muerte.
